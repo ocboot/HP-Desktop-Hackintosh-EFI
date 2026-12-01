@@ -1,0 +1,28 @@
+{
+  "repo": "HP-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "HP Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Desktop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "hp"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/HP/HP t640 Thin Client",
+      "slug": "hp-t640-thin-client-efi",
+      "title_en": "HP t640 Thin Client",
+      "folder": "HP-t640-Thin-Client",
+      "version": "1.0.8"
+    }
+  ]
+}
