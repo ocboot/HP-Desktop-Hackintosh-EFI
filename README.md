@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **HP t640 Thin Client** — [EFI Download](https://github.com/ocboot/HP-Desktop-Hackintosh-EFI/releases/download/latest/HP-t640-Thin-Client-EFI.7z) · [Details](https://ocboot.com/hp-t640-thin-client-efi/)
+- **HP t640 Thin Client** — [EFI Download](https://github.com/ocboot/HP-Desktop-Hackintosh-EFI/releases/download/latest/HP-t640-Thin-Client-EFI.7z) · [Details](https://ocboot.com/hp-t640-thin-client-hackintosh-efi/)
 
 ## Installation Guide
 
